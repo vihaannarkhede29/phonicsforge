@@ -2,8 +2,7 @@
 
 Real-time, in-browser speech coaching for pre-readers (~ages 3–8). Teach a baby dragon to talk, and it teaches your kid to talk back.
 
-Babble is an **offline-first PWA** with **no backend, no accounts, and 100% on-device** processing. Built for **Milpitas Hacks 2** (Track 1: Interactive Learning). Formerly "PhonicsForge."
-
+Babble is an **offline-first PWA** with **no backend, no accounts, and 100% on-device** processing. 
 ---
 
 ## What it is
